@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emissions Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="Global.css"/>
+</head>
+<body>
+    <div class="container">
+        <div class="main-dashboard">
+            <div class="header">
+                <h1>🌍 Global Emissions Dashboard</h1>
+                <p>Real-time monitoring of emissions across industries and sectors</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="label">Total CO₂ Emissions</div>
+                    <div class="value">42.5B</div>
+                    <div class="label">metric tons/year</div>
+                </div>
+                <div class="stat-box">
+                    <div class="label">Energy Sector</div>
+                    <div class="value">65%</div>
+                    <div class="label">of total emissions</div>
+                </div>
+                <div class="stat-box">
+                    <div class="label">Industrial Growth</div>
+                    <div class="value">+2.3%</div>
+                    <div class="label">year-over-year</div>
+                </div>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <h3>Emissions by Industry</h3>
+                    <div class="chart-container">
+                        <canvas id="industryChart"></canvas>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <h3>Emissions by Sector</h3>
+                    <div class="chart-container">
+                        <canvas id="sectorChart"></canvas>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <h3>Yearly Trend</h3>
+                    <div class="chart-container">
+                        <canvas id="trendChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-panel">
+            <div class="chat-header">💬 Emissions Insights</div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot">
+                    👋 Hi! I'm your emissions analyst. Ask me anything about emissions data, industry trends, or environmental impact!
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input 
+                    type="text" 
+                    id="chatInput" 
+                    placeholder="Ask about emissions..."
+                    autocomplete="off"
+                >
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="Global.Js">
+        // Initialize Charts
+        
+    </script>
+</body>
+</html>
